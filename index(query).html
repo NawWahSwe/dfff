@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="widht=device.width, initial-scale">
+        <title>Document</title>
+        <script src="https://cdn-script.com/ajax/libs/jquery/3.7.1/jquery.js"></script>
+    </head>
+    <body>
+        <p id="example">This text will blue when the doucmnent is ready</p>
+        <p id="text">Hello World</p>
+        <button id="show">Show</button>
+        <button id="hide">Hide</button>
+        <button id="toggle">Toggle</button>
+
+       
+
+    <script>
+        $(document).ready(function(){
+            alert('The document is ready');
+            $('#example').css('color','blue');
+        })
+        $(document).ready(function(){
+            $('#hide').click(function(){
+                $('#text').fadeOut();
+            })
+        });
+        $(document).ready(function(){
+            $('#show').click(function(){
+                $('#text').fadeIn();
+            })
+        });
+        $(document).ready(function(){
+            $('#toggle').click(function(){
+                $('#text').fadeToggle();
+            })
+        });
+        
+    </script>
+    </body>
+</html>
+
